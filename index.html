@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <link rel="stylesheet" href="style.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+     <title>BurgerBarn</title>
+</head>
+<body>
+    <!-- home -->
+    
+    <header>
+        <div class="logo">
+            <h4>Burger<span>Barn</span></h4>
+            <img src="data:image/png;base64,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" alt="Burger">
+        </div>
+        <nav>
+            <ul>
+<li>
+     <a href="#Home">Home</a>
+    </li>
+    <li>
+        <a href="#menu">Menu</a>
+    </li>
+    <li>
+        <a href="#Gallery">Gallery</a></li>
+        <li>
+            <a href="#deals">Deals</a>
+</li>
+<li>
+    <a href="#reviews">Reviews</a></li>
+<li>
+    <a href="#contact">Contact</a>
+</li>
+</ul>
+<button>Order Now</button>
+</nav>
+
+</header>
+
+
+<!-- hero -->
+
+
+<section class="hero" id="Home">
+
+      <div class="hero-content">
+      
+       <div class="badge">
+        Rated #1 Local Burger Spot
+       </div>
+    <h1> We Grill <span>Burgers</span><br> That People Crave</h1>
+<p>Flame-grilled patties, fresh-baked brioche buns and hand-cut fries made from scratch every day in our open kitchen. Come hungry, leave happy.</p>
+      <div class="hero-button"> 
+    <button class="book-button">Book a Table</button>
+    <a class="menu-button" href="#menu">View Menu</a>
+        
+    </div>
+     <div class="features">
+
+                <span><span class="check-icon">✓</span> Free delivery over $20</span>
+
+                <span><span class="check-icon">✓</span> Open 7 days a week</span>
+
+            </div>
+
+       </div>
+      </div>
+      <div class="burger">
+<img src="./img/a large burger.jfif" alt=" burger">
+<div class="burger1">
+<span>*****</span>
+<h4>5.0 Rating</h4>
+<p>From 2,222+reviews</p>
+</div>
+<div class="burger2">
+    <h3>120<span>+</span></h3>
+<p>Daily Orders Served</p>
+</div>
+<div  class="burger3">
+    <h3>98<span>%</span></h3>
+    <p>Happy Customers</p>
+</div>
+      </div>
+    </section>
+      
+      <!-- footer -->
+      
+      <footer>
+    <div class="footer-content">
+        <p>PROUDLY MADE WITH FRESH INGREDIENTS FROM</p>
+    </div>
+<nav>
+<ul>
+    <li>
+
+        <a href="#FarmFresh">Farm Fresh</a>
+    </li>
+     <li>
+       
+        <a href="#BakeHouse">Bake House</a>
+    </li>
+     <li>
+        
+        <a href="#GreenField">Garden Fresh</a>
+    </li>
+     <li>
+        <a href="#PrimeBeef">Prime Beef</a>
+    </li>
+     <li>
+        <a href="#QuickDrop">Quick Drop</a>
+    </li>
+    <li>
+        <a href="#DailyDairy">Daily Dairy</a>
+    </li>
+</ul>
+
+</nav>
+</footer>
+<section id="menu">
+    <div class="menu-content">
+        <h4>Our Menu</h4>
+        <h2> Fresh,Flame-Grilled,Made<br>to Order</h2>
+        <p>Every item fired to order over an open flame-no freezer,no shortcuts,<br>ever.</p>
+    </div>
+    
+    <div class="cards">
+<div class="card1">
+    <i class="fa-solid fa-burger"></i>
+<h3>Barn Classic</h3>
+<p>Flame-grilled beef patty,melted cheddar.<br>crisp lettuce,tomato and our house <br>sauce on a toasted brioche bun.</p>
+<h4>From $8.90 <i class="fa-solid fa-arrow-right"></i></h4>
+</div>
+
+
+<div class="card2">
+    <i class="fa-solid fa-fire"></i>
+    <h3>Double Smash</h3>
+    <p>Two smashed patties with crispy lacy<br> edges,American cheese and <br> carmellized onions.The crowd favorite.</p>
+<h4>From $9.90 <i class="fa-solid fa-arrow-right"></i></h4>
+</div>
+
+<div class="card3">
+    <i class="fa-solid fa-drumstick-bite"></i>
+    <h3>Crispy Chicken</h3>
+    <p>Buttermilk-fried chicken breast, cool slaw and spicy mayo served on a buttered brioche bun.</p>
+<h4>From $8.50 <i class="fa-solid fa-arrow-right"></i></h4>
+</div>
+
+<div class="card4">
+    <i class="fa-solid fa-leaf "></i>
+    <h3>Veggie Deluxe</h3>
+    <p>Grilled portobello, roasted peppers and garlic aioli. Big flavor, no beef required.</p>
+<h4>From $8.20 <i class="fa-solid fa-arrow-right"></i></h4>
+</div>
+
+<div class="card5">
+    <i class="fa-solid fa-bacon"></i>
+    <h3>Loaded Fries</h3>
+    <p>Hand-cut fries smothered in cheese sauce, crispy bacon bits and pickled jalapenos.</p>
+<h4>From $5.40 <i class="fa-solid fa-arrow-right"></i></h4>
+</div>
+
+<div class="card6">
+    <i class="fa-solid fa-glass-water"></i>
+    <h3>Thick Shakes</h3>
+    <p>Hand-spun shakes in vanilla, chocolate, strawberry and salted caramel, topped with whipped cream.</p>
+<h4>From $4.90 <i class="fa-solid fa-arrow-right"></i></h4>
+</div>
+
+    </div>
+</section>
+
+<section id="story">
+<div class="story">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQfJAG_Y3HUpJ8XbeUyBoyDzAKsdAyM__RT9Nh950_mmg&s=10" alt="restaurant">
+<div class="story-content">
+<h4>OUR STORY</h4>
+<h2>From a Small Grill to the Neighborhood favorite</h2>
+<p>
+    It started with one backyard grill and a stubborn belief: burgers <br> deserve the same craft as fine dining. Today our kitchen still fires<br> everything over open flame — no shortcuts, no freezers, no<br> apologies.
+</p>
+<ul class="features-list">
+    <li>
+        <span class="check-icon">✓</span>
+        <span><strong> 100% fresh ingredients,delivered every morning</strong></span>
+    </li>
+    <li>
+        <span class="check-icon">✓</span>
+        <span><strong>Flame-grilled over an open fire</strong></span>
+    </li>
+    <li>
+        <span class="check-icon">✓</span>
+        <span><strong>Free delivery on orders over $20</strong></span>
+    </li>
+    <li>
+        <span class="check-icon">✓</span>
+        <span><strong>Open 7 days a week, 11 AM – 11 PM </strong></span>
+    </li>
+</ul>
+<button >See Our Menu</button>
+
+</div>
+</div>
+</section>
+
+<footer class="footer">
+    <div class="footer-card">
+        <h3>120+</h3>
+        <p>Happy Customers Daily</p>
+    </div>
+    <div class="footer-card">
+        <h3>85</h3>
+        <p>Signature Recipes</p>
+    </div>
+    <div class="footer-card">
+        <h3>14</h3>
+        <p>Local Awards</p>
+    </div>
+    <div class="footer-card">
+        <h3>6</h3>
+        <p>Years Of Grilling</p>
+    </div>
+</footer>
+</section>
+
+<!--  -->
+
+
+<section id="Gallery">
+<div class="our-gallery">
+    <h4>OUR GALLERY</h4>
+    <h2><strong>Straight Off the Grill</strong></h2>
+<p>A taste of what's cooking: fresh, fired and plated daily.</p>
+
+</div>
+<div class="cards">
+    <div class="card1">
+        <div class="gallery-image">
+        <img src="./img/burn classic.jfif" alt=" Burn classic">
+            <button>Order Now <i class="fa-solid fa-arrow-right"></i></button>  
+        </div>
+<h4>SIGNATURE</h4>
+<h2>The Barn Classic</h2>
+</div>
+<div class="card2">
+        <div class="gallery-image">
+            <img src="./img/كلاسيك.jfif" alt=" classic">
+            <button>Order Now <i class="fa-solid fa-arrow-right"></i></button>
+        </div>
+<h4>CLASSIC</h4>
+<h2>Double Smash</h2>
+
+</div>
+<div class="card3">
+    <div class="gallery-image">
+    <img src="./img/كرسبي.jfif" alt="crispiy ">
+    <button>Order Now <i class="fa-solid fa-arrow-right"></i></button>
+    </div>
+<h4>CHICKEN</h4>
+<h2>Crispy Chicken</h2>
+    
+</div>
+<div class="card4">
+    <div class="gallery-image">
+    <img src="./img/بطاطس.jfif" alt="fries">
+    <button>Order Now<i class="fa-solid fa-arrow-right"></i> </button>
+    </div>
+<h4>SIDES</h4>
+<h2>Hand -Cut Fries</h2>
+</div>
+
+<div class="card5">
+    <div class="gallery-image">
+    <img src="./img/جريل.jfif" alt="Grill">
+    <button>Order Now<i class="fa-solid fa-arrow-right"></i></button>
+    </div>
+<h4>FEAST</h4>
+<h2>Grill Platter</h2>
+</div>
+<div class="card6">
+    <div class="gallery-image">
+    <img src="./img/ميلك شيك.jfif" alt="Drink">
+    <button>Order Now<i class="fa-solid fa-arrow-right"></i></button>
+    </div>
+<h4>DRINK</h4>
+<h2>Thick Shakes</h2>
+</div>
+</div>
+</section>
+<section id="reviews">
+<div class="reviews-content">
+<h4>REVIEWS</h4>
+<h2>What Our Regulars Say</h2>
+<p>Don't take our word for it. Hear it from the people who keep coming back.</p>
+
+</div>
+<div class="cards">
+<div class="card1">
+    <span class="stars">*****</span>
+    <span class="quate">"</span>
+   <p> Hands down the best smash burger in<br> town. Crispy-edged patty, pillowy<br> bun, and a house sauce I think about at <br>least once a week.</p>
+<div class="person">
+   <img src="./img/review1.jfif" alt="review">
+<div class="person-details">
+<h4>Marcus Reed</h4>
+<p>Local Food Blogger</p>
+</div>
+</div>
+</div>
+<div class="card2" >
+<span class="stars">*****</span>
+<span class="quate">"</span>
+<p>We order the Duo Feast every Friday. Consistent quality, piping-hot delivery,<br> and those loaded fries are dangerously<br> good.</p>
+<div class="person">
+<img src="./img/review4.jfif" alt="review">
+<div class="person-details">
+<h4> Aisha Khan</h4>
+<p>Regulal Customer</p>
+</div>
+</div>
+</div>
+<div class="card3">
+<span class="stars">*****</span>
+<span class="quate">"</span>
+<p>Burger Barn catered our office lunch<br> and everyone is still talking about it.<br>Fresh, fast, and unbelievably friendly.</p>
+<div class="person">
+<img src="./img/review3.jfif" alt="review">
+<div class="person-details">
+<h4>Tom Becker</h4>
+<p>Office Manage,BrightWorks</p>
+</div>
+</div>
+</div>
+
+</div>
+
+</section>
+<section id="deals">
+<div>
+    <h2>Deals Worth Coming Back <br>For</h2>
+<p>Great-value combos for solo lunches, date nights and family feasts.</p>
+</div>
+<div class="cards-deals">
+<div class="card1">
+<h4>Solo Deal</h4>
+<p>Perfect for a quick lunch break</p>
+<p> <sup>$</sup> <span>9.90</span><sub>Per meal</sub></p>
+<ul>
+    <li>
+        <span>✓</span>Barn Classic burger
+    </li>
+    <li><span>✓</span> Hand-cut fries</li>
+<li><span>✓</span>Regular soft drink</li>
+<li><span>✓</span>Free delivery over $20</li>
+<li class=" false"><span>×</span>Loaded fries upgrade </li>
+
+</ul>
+<button>Order Now</button>
+
+</div>
+<div class="card2">
+<h4 class="most"> Most Popular</h4>
+<h4> Duo Feast</h4>
+<p> Ideal for date night or  catch-up</p>
+<p> <sup>$</sup> <span>16.90</span><sub>Per meal</sub></p>
+<ul>
+    <li> <span>✓</span> 2 signature burgers</li>
+<li><span>✓</span> loaded frirs to share</li>
+<li><span>✓</span> 2soft drinks</li>
+<li><span>✓</span> free delivery over $20</li>
+<li><span>✓</span > priority kitchen slot</li>
+</ul>
+<button>Order Now</button>
+</div>
+<div class="card3">
+<h4>Family Bundle</h4>
+<p>Feed the whole crew.</p>
+<h2><sup>$</sup> <span>29.90</span><sub>per meal</sub></h2>
+<ul>
+<li><span>✓</span> 4burgers(mix&match)</li>
+<li><span>✓</span>2sides of your choice </li>
+<li><span>✓</span>4soft drinks</li>
+<li><span>✓</span> free delivery over $20</li>
+<li><span>✓</span>kid's shanke on the house</li>
+</ul>
+<button>Order Now</button>
+</div>
+
+
+</div>
+</section>
+<section id="contact">
+<div class=" contact-content" >
+<h4 class="book">Book A Table</h4>
+<h2> Reserve Your Table Today</h2>
+<p>Tell us when you're coming. We'll have the grill hot and a table,<br> ready. For orders over $20, delivery is on us.</p>
+<ul>
+<li><i class="fa-solid fa-location-dot"></i>
+<h4 >Visit Us </h4>
+<p>22 Flame street,Brooklyn,NY 11211</p>
+</li>
+<li>
+<i class="fa-solid fa-phone"></i>
+<h4>Call Us</h4>
+<p>+1 (555) 234-6789</p>
+</li>
+<li>
+<i class="fa-solid fa-envelope"></i>
+<h4>Email Us</h4>
+<p>hello@burgerbarn.com</p>
+</li>
+<li>
+<i class="fa-solid fa-clock"></i>
+<h4>Opening Hours</h4>
+<p>Mon-Sun, 11:00 AM - 11:00 PM</p>
+</li>
+</ul>
+
+</div>
+
+<div class="social">
+   <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+  <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+<a href="#"><i class="fa-brands fa-instagram"></i></a>
+<a href="#"><i class="fa-brands fa-dribbble"></i></a>
+</div>
+<div class="data">
+<form>
+    <label for="name">Name</label>
+<input id="name" type="text" name="name" placeholder="John Carter">
+<label for="email">Email</label>
+<input id="email" type="email" name="email" placeholder="john@company.com">
+<label for="phone">Phone</label>
+<input id="phone" type="tel" name="phone" placeholder="+1 (555) 000-0000">
+<label for="message">Text Message</label>
+<textarea id="message" name="message" placeholder="Party size, date and time, or your delivery order"></textarea>
+<button>Book Reservation <i class="fa-solid fa-paper-plane"></i></button>
+</form>
+</div>
+<div  class="end-footer">
+<div class="logo2">
+<h4><i class="fa-solid fa-burger"></i> Burger<span>Barn</span></h4>
+<p> Flame-grilled burgers,hand-cut fries and<br> thick shakes since 2019.Fresh ingredient,<br>hinest prices, and that keeps you<br>coming back.</p>
+</div>
+<div class="quick">
+    <h3>Quick Links</h3>
+    <ul>
+        <li><a href="#Home">Home</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#Gallery">Gallery</a></li>
+        <li><a href="#deals">Deals</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+        <li><a href="#contact">Contact</a></li>
+        
+    </ul>
+    
+</div>
+<div class="menuu">
+<h3>Menu</h3>
+<ul>
+<li><a href="#">Barn Classic</a></li>
+<li><a href="#"> Double Smash</a></li>
+<li><a href="#">Crispy Chicken</a></li>
+<li><a href="#"> Loaded Fries</a></li>
+<li><a href="#"> Thick Shakes</a></li>
+</ul>
+</div>
+
+<div class=new> 
+<h3>Newseletter</h3>
+<p>Fresh deals & secret menu drops,<br>monthly.No spam,ever.</p>
+<form>
+<input type="email" name="email" placeholder="Enter Your email" > <i class="fa-solid fa-arrow-right"></i>
+
+</form>
+</div>
+<div class="copy">
+<hr>
+<p class="copyright">&copy; 2026 BurgerBarn. All rights reserved.</p>
+<a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+<a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+<a href="#"><i class="fa-brands fa-instagram"></i></a>
+<a href="#"><i class="fa-brands fa-dribbble"></i></a>
+</div>
+</div>
+
+</section>
+</section>
